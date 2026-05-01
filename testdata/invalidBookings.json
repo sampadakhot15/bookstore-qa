@@ -1,0 +1,87 @@
+[
+  {
+    "description": "missing firstname",
+    "payload": {
+      "lastname": "Smith",
+      "totalprice": 100,
+      "depositpaid": true,
+      "bookingdates": { "checkin": "2025-06-01", "checkout": "2025-06-07" }
+    }
+  },
+  {
+    "description": "missing lastname",
+    "payload": {
+      "firstname": "John",
+      "totalprice": 100,
+      "depositpaid": true,
+      "bookingdates": { "checkin": "2025-06-01", "checkout": "2025-06-07" }
+    }
+  },
+  {
+    "description": "missing bookingdates entirely",
+    "payload": {
+      "firstname": "John",
+      "lastname": "Smith",
+      "totalprice": 100,
+      "depositpaid": true
+    }
+  },
+  {
+    "description": "totalprice is a string instead of number",
+    "payload": {
+      "firstname": "John",
+      "lastname": "Smith",
+      "totalprice": "one hundred",
+      "depositpaid": true,
+      "bookingdates": { "checkin": "2025-06-01", "checkout": "2025-06-07" }
+    }
+  },
+  {
+    "description": "checkout before checkin",
+    "payload": {
+      "firstname": "John",
+      "lastname": "Smith",
+      "totalprice": 100,
+      "depositpaid": true,
+      "bookingdates": { "checkin": "2025-12-31", "checkout": "2025-01-01" }
+    }
+  },
+  {
+    "description": "completely empty body",
+    "payload": {}
+  },
+  {
+    "description": "null payload",
+    "payload": null
+  },
+  {
+    "description": "depositpaid is a string instead of boolean",
+    "payload": {
+      "firstname": "John",
+      "lastname": "Smith",
+      "totalprice": 100,
+      "depositpaid": "yes",
+      "bookingdates": { "checkin": "2025-06-01", "checkout": "2025-06-07" }
+    }
+  },
+  {
+    "description": "invalid date format for checkin",
+    "payload": {
+      "firstname": "John",
+      "lastname": "Smith",
+      "totalprice": 100,
+      "depositpaid": true,
+      "bookingdates": { "checkin": "not-a-date", "checkout": "2025-06-07" }
+    }
+  },
+  {
+    "description": "negative totalprice",
+    "payload": {
+      "firstname": "John",
+      "lastname": "Smith",
+      "totalprice": -500,
+      "depositpaid": true,
+      "bookingdates": { "checkin": "2025-06-01", "checkout": "2025-06-07" }
+    }
+  }
+]

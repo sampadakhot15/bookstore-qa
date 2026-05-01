@@ -1,0 +1,35 @@
+{
+  "name": "bookstore-qa",
+  "version": "1.0.0",
+  "description": "Test suite for DemoQA Book store with POM, reusable fixtures, and CI-ready execution using playwright and Typescript",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:debug": "playwright test --debug",
+    "lint": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sampadakhot15/bookstore-qa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sampadakhot15/bookstore-qa/issues"
+  },
+  "homepage": "https://github.com/sampadakhot15/bookstore-qa#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^6.0.3"
+  }
+}
