@@ -35,5 +35,7 @@ I have added negative tests to check conditions mentioned below but the API retu
 4. Check In date > check out
 5. depositpaid is a string instead of Boolean 
 
-
-
+AI based API testing:
+I generated plan.md file using playwright Agent
+It created seed.spec.ts file
+I am unable to progress further because of the copilot plan upgrade issue
