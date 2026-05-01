@@ -6,7 +6,12 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 1 : 1,
-  reporter: 'html',
+  reporter: process.env.CI
+    ? [["html", { outputFolder: "my-report" }], ["list"]]
+    : [
+        ["html", { open: "failures-only", outputFolder: "my-report" }],
+        ["list", { outputFolder: "./test-results" }],
+      ],
 
   use: {
     trace: 'on-first-retry',
